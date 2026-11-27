@@ -1,0 +1,24 @@
+.rg { width: 250px; }
+.rg-card { margin-bottom: 10px; }
+.rg-dname { font-size: 1.1em; text-align: center; margin-bottom: 6px; }
+
+/* like the Rituals app: small tiles around a big round power button */
+.rg-grid { display: grid; grid-template-columns: 74px 104px 74px; grid-template-rows: 74px 74px; gap: 8px; justify-content: center; align-items: center; }
+.rg-tile { width: 74px; height: 74px; border-radius: 18px; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.18); color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; overflow: hidden; }
+.rg-ticon { font-size: 1.6em; line-height: 1; display: flex; align-items: center; justify-content: center; }
+.rg-tlabel { font-size: 0.7em; letter-spacing: 0.5px; margin-top: 5px; padding: 0 4px; line-height: 1.1; max-width: 100%; }
+.rg-bars { width: 32px; height: 26px; fill: #fff; }
+.rg-wifi { grid-column: 1; grid-row: 1; border-radius: 50%; width: 56px; height: 56px; justify-self: end; align-self: end; }
+.rg-perfume { grid-column: 3; grid-row: 1; border-radius: 50%; width: 56px; height: 56px; justify-self: start; align-self: end; }
+.rg-perfume .rg-tlabel { display: none; }
+.rg-speed { grid-column: 1; grid-row: 2; }
+.rg-fill { grid-column: 3; grid-row: 2; }
+.rg-power { grid-column: 2; grid-row: 1 / span 2; width: 104px; height: 104px; border-radius: 50%; justify-self: center; background: rgba(255,255,255,0.1); border: 2px solid rgba(255,255,255,0.35); color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.rg-power i { font-size: 2.2em; }
+.rg-power span { font-size: 0.85em; letter-spacing: 1px; margin-top: 8px; }
+.rg-power.is-on { border-color: var(--rg-color); background: rgba(255,255,255,0.16); box-shadow: 0 0 18px var(--rg-color); }
+.rg-power.is-on i, .rg-power.is-on span { color: var(--rg-color); }
+.rg-status { text-align: center; margin-top: 8px; font-size: 0.95em; }
+.rg-history { margin: 6px 0 0 0; border-top: 1px solid #333; padding-top: 4px; text-align: center; }
+.rg-ev { line-height: 1.4; }
+.rg-error { margin-top: 8px; color: #f44336; font-size: 0.9em; }
